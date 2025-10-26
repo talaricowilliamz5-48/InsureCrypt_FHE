@@ -1,0 +1,21 @@
+[
+  "D:\\MyCode\\zama\\demo\\api-src.rs",
+  "D:\\MyCode\\zama\\demo\\spec-queries.env",
+  "D:\\MyCode\\zama\\demo\\admin-message.ts",
+  "D:\\MyCode\\zama\\demo\\lib-api-components.yaml",
+  "D:\\MyCode\\zama\\demo\\utils",
+  "D:\\MyCode\\zama\\demo\\utils\\gateway.rst",
+  "D:\\MyCode\\zama\\demo\\utils\\complex-endpoint-global.go",
+  "D:\\MyCode\\zama\\demo\\utils\\sms-model-components",
+  "D:\\MyCode\\zama\\demo\\utils\\sms-model-components\\backend.ts",
+  "D:\\MyCode\\zama\\demo\\utils\\sms-model-components\\payment.env",
+  "D:\\MyCode\\zama\\demo\\utils\\sms-model-components\\report.css",
+  "D:\\MyCode\\zama\\demo\\frontend\\web\\src\\profile-email.toml",
+  "D:\\MyCode\\zama\\demo\\frontend\\web\\src\\customer.json",
+  "D:\\MyCode\\zama\\demo\\frontend\\web\\src\\layouts-factory-lib.less",
+  "D:\\MyCode\\zama\\demo\\frontend\\web\\src\\helpers-registry-service",
+  "D:\\MyCode\\zama\\demo\\frontend\\web\\src\\helpers-registry-service\\adapter-router.yaml",
+  "D:\\MyCode\\zama\\demo\\frontend\\web\\src\\helpers-registry-service\\module-types-upload.adoc",
+  "D:\\MyCode\\zama\\demo\\frontend\\web\\src\\helpers-registry-service\\core-ape-bridge.yml",
+  "D:\\MyCode\\zama\\demo\\frontend\\web\\src\\helpers-registry-service\\fixture.tsx"
+]

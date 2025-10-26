@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\demo\frontend\web\src\helpers-registry-service\module-types-upload.adoc
+// Generated at: 2025-10-26T06:51:38.551Z
